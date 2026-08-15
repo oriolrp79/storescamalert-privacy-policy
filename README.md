@@ -1,0 +1,1 @@
+# storescamalert-privacy-policy
